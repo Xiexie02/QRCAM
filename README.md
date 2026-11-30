@@ -8,15 +8,13 @@ A responsive adviser console and mobile-browser QR attendance scanner. Students 
 - Responsive adviser console with working overview, roster, reports, classroom settings, teacher account creation/editing, connection status, manual refresh, and sign-out controls.
 - Administrator-managed teacher logins with password hashing; teachers can update their own name, username, and password after confirming their current password.
 - Overview displays overall, male, and female enrollee totals; gender is not shown on individual student rows.
-- Persistent light/dark themes, collapsible navigation, and an editable monthly SF-2 preview with automatic attendance totals before printing.
+- Persistent light/dark themes and collapsible navigation.
 - Student enrollment and CSV import (`student_no,full_name,class_section`).
 - Per-student QR codes that can be downloaded or printed.
 - Mobile camera scanning; duplicate scans do not create duplicate attendance.
 - Automatically refreshed dashboard, present/absent totals, and attendance list.
 - Atomic manual attendance changes with before/after audit records and an adviser-visible history.
 - Printable daily attendance reports across a date range (up to 366 days).
-- Printable monthly SF-2 roster reports using enrolled students, with editable school metadata and blank attendance cells for manual completion.
-- SF-1 roster CSV import shortcut in Reports; the generated roster CSV uses LRN as `student_no` and the SF-1 section as `class_section`.
 - Mobile-friendly layout and local copies of the QR libraries; no third-party runtime CDN.
 
 ## Requirements
